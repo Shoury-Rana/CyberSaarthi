@@ -1,0 +1,6 @@
+[submodule "CyberSaarthi_-n8n-exports"]
+	path = CyberSaarthi_-n8n-exports
+	url = https://github.com/Shoury-Rana/CyberSaarthi_-n8n-exports.git
+[submodule "CyberSaarthi_-industrial-training-report"]
+	path = CyberSaarthi_-industrial-training-report
+	url = https://github.com/Shoury-Rana/CyberSaarthi_-industrial-training-report.git
